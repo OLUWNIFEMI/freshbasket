@@ -13,6 +13,13 @@ body {
     font-family:sans-serif;
 }
 
+.icon-container {
+    padding: 1rem;
+    background-color: RGBa(0, 0, 0, .2);
+    width: fit-content;
+    border-radius: 5px;
+}
+
 .primary-btn{
     display: inline-block;
     outline: none;
