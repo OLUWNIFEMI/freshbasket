@@ -225,10 +225,11 @@ li {
     padding: 2rem 19rem;
     display: flex;
     justify-content: center;
+    color: white;
 }
 
 .footer-items {
-    background-color: green;
+    background-color: rgb(26, 182, 31);
     padding: 5rem 0;
     font-size: 1.7rem;
     display: flex;
